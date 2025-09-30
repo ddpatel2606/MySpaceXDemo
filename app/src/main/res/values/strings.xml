@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">SpaceX</string>
+
+    <string name="error_connection">Unable to fetch data, please check your internet connection and try again.</string>
+    <string name="error_service">API service is not responding at the moment, please try again later.</string>
+    <string name="error_unknown">Unknown error occurred.</string>
+    <string name="logo_description">logo_description</string>
+    <string name="succeed">succeed</string>
+    <string name="company">COMPANY</string>
+    <string name="launch_success">Launch Success</string>
+    <string name="content_desc_filter">filter_icon</string>
+    <string name="generic_error">An error occurred. Please try again.</string>
+    <string name="launches">LAUNCHES</string>
+    <string name="was_founded_by_in_it_has_now_employees_launch_sites_and_is_valued_at_usd">%1$s was founded by %2$s in %3$d. It has now %4$d employees, %5$d launch sites, and is valued at %6$s USD.</string>
+    <string name="no_links_available">No links available</string>
+    <string name="no_launches_to_show">Looks like you don\'t have any launches</string>
+    <string name="no_stays_image_content_desc">no_stays_yet\n</string>
+    <string name="close_button">close_button\n</string>
+    <string name="filter_by_launch_status">Filter by launch status</string>
+    <string name="sort_by_year">Sort by Year</string>
+    <string name="apply_filter">Apply Filter</string>
+    <string name="reset_filter">Reset Filter</string>
+    <string name="mission">Mission: %1$s</string>
+    <string name="date_time_at">Date/Time: %1$s at %2$s</string>
+    <string name="rocket">Rocket: %1$s / %2$s</string>
+    <string name="days">Days: %1$s</string>
+    <string name="not_found">Not Found</string>
+    <string name="usage_limit_reached">Usage limit reached</string>
+    <string name="internal_server_error">Internal Server Error</string>
+    <string name="something_went_wrong">Something went wrong</string>
+</resources>

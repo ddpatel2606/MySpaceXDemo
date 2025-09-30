@@ -1,0 +1,12 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application tools:ignore="MissingApplicationIcon">
+        <activity
+            android:name=".HiltTestActivity"
+            tools:replace="android:windowSoftInputMode"
+            android:windowSoftInputMode="adjustPan"
+            android:exported="false" >
+        </activity>
+    </application>
+</manifest>
